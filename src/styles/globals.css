@@ -1,0 +1,407 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  scroll-behavior: smooth;
+}
+
+/* width */
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  background: #222222;
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: #ffcc33;
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: #cc9900;
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+  background: #f0f0f0;
+}
+
+main {
+  overflow-x: hidden;
+}
+
+.extraNavbar,
+.contactsFooter {
+  font-family: "MonumentExtended", sans-serif;
+  font-size: normal;
+}
+
+.homeHero_desc {
+  font-family: "Montserrat", sans-serif;
+  font-weight: normal;
+}
+
+.homePage__hero,
+.HomePagePartners {
+  font-family: "MonumentExtended", sans-serif;
+  font-size: 400;
+}
+
+.whyChoose_us h1,
+.homePageServices h1,
+.homePageTeam h1,
+.teamMember_occupation,
+.faq h1,
+.about_certificate h1,
+.goals h2,
+.service_dropdown h3,
+.portfolio_projects h1,
+.serviceType,
+.comments h2,
+.serviceInnter_hero h1 {
+  font-family: "MonumentExtended", sans-serif;
+  font-weight: 500;
+}
+
+.whyChoose_us p {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 500;
+}
+
+.tag_text {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+.footer-link {
+  position: relative;
+}
+
+.footer-link:hover {
+  .footer-link::after {
+    transform: scaleX(1);
+  }
+}
+
+.footer-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  height: 1px;
+  background: #fff;
+  transition: all 0.3s ease;
+  transform: scaleX(0);
+}
+
+.goals__list p {
+  font-family: "Montserrat" !important;
+}
+
+.goal_card h5,
+.goal_card h4 {
+  font-family: "Montserrat" !important;
+}
+
+.all_services_link {
+  position: relative;
+  transition: transform 0.3s ease-in-out;
+
+  &::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0px;
+    height: 2px;
+    background-color: #ffcc33;
+    transition: all 0.3s ease-in-out;
+  }
+
+  &:hover::after {
+    width: 100%;
+  }
+
+  &:hover {
+    transform: scale(105%);
+
+    & span {
+      color: #ffcc33;
+    }
+
+    & svg {
+      & path {
+        fill: #ffcc33;
+      }
+    }
+  }
+}
+
+.loader {
+  color: #ffcc33;
+  font-size: 10px;
+  width: 1em;
+  height: 1em;
+  border-radius: 50%;
+  position: relative;
+  text-indent: -9999em;
+  animation: mulShdSpin 1.3s infinite linear;
+  transform: translateZ(0);
+  display: block;
+  margin: 60px auto;
+}
+
+@keyframes mulShdSpin {
+  0%,
+  100% {
+    box-shadow: 0 -3em 0 0.2em, 2em -2em 0 0em, 3em 0 0 -1em, 2em 2em 0 -1em,
+      0 3em 0 -1em, -2em 2em 0 -1em, -3em 0 0 -1em, -2em -2em 0 0;
+  }
+  12.5% {
+    box-shadow: 0 -3em 0 0, 2em -2em 0 0.2em, 3em 0 0 0, 2em 2em 0 -1em,
+      0 3em 0 -1em, -2em 2em 0 -1em, -3em 0 0 -1em, -2em -2em 0 -1em;
+  }
+  25% {
+    box-shadow: 0 -3em 0 -0.5em, 2em -2em 0 0, 3em 0 0 0.2em, 2em 2em 0 0,
+      0 3em 0 -1em, -2em 2em 0 -1em, -3em 0 0 -1em, -2em -2em 0 -1em;
+  }
+  37.5% {
+    box-shadow: 0 -3em 0 -1em, 2em -2em 0 -1em, 3em 0em 0 0, 2em 2em 0 0.2em,
+      0 3em 0 0em, -2em 2em 0 -1em, -3em 0em 0 -1em, -2em -2em 0 -1em;
+  }
+  50% {
+    box-shadow: 0 -3em 0 -1em, 2em -2em 0 -1em, 3em 0 0 -1em, 2em 2em 0 0em,
+      0 3em 0 0.2em, -2em 2em 0 0, -3em 0em 0 -1em, -2em -2em 0 -1em;
+  }
+  62.5% {
+    box-shadow: 0 -3em 0 -1em, 2em -2em 0 -1em, 3em 0 0 -1em, 2em 2em 0 -1em,
+      0 3em 0 0, -2em 2em 0 0.2em, -3em 0 0 0, -2em -2em 0 -1em;
+  }
+  75% {
+    box-shadow: 0em -3em 0 -1em, 2em -2em 0 -1em, 3em 0em 0 -1em, 2em 2em 0 -1em,
+      0 3em 0 -1em, -2em 2em 0 0, -3em 0em 0 0.2em, -2em -2em 0 0;
+  }
+  87.5% {
+    box-shadow: 0em -3em 0 0, 2em -2em 0 -1em, 3em 0 0 -1em, 2em 2em 0 -1em,
+      0 3em 0 -1em, -2em 2em 0 0, -3em 0em 0 0, -2em -2em 0 0.2em;
+  }
+}
+
+.services_card {
+  & svg {
+    path {
+      transition: all 0.3s ease;
+    }
+  }
+
+  & h4 {
+    transition: all 0.3s ease;
+  }
+
+  &:hover {
+    & svg {
+      & path {
+        fill: #ffcc33;
+      }
+    }
+
+    & h4 {
+      color: #ffcc33;
+    }
+  }
+}
+
+.portfolio_hero_image {
+  clip-path: polygon(25% 0%, 100% 0%, 75% 100%, 0% 100%);
+}
+
+.service_item-link {
+  & img {
+    filter: grayscale(1);
+    transition: filter 0.3s ease;
+  }
+
+  &:hover {
+    & img {
+      filter: grayscale(0);
+    }
+  }
+}
+
+.accordion {
+  background: #f1f1f1;
+  border-radius: 56px;
+}
+
+.accordion__content {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition-duration: 0.3s;
+}
+
+.accordion__content-body {
+  overflow: hidden;
+  padding-bottom: 5px;
+  display: flex;
+  flex-direction: column;
+
+  & a {
+    font-family: "MonumentExtended", sans-serif;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    border-bottom: 2px solid #c0c0c0;
+    padding: 4px 45px;
+    font-weight: 700;
+    border-radius: 0 0 48px 48px;
+  }
+
+  & .service__link {
+    border-radius: 0 0 48px 48px;
+
+    & a {
+      border: none;
+    }
+  }
+}
+
+.accordion__details {
+  cursor: pointer;
+  padding: 0 36px;
+  border-radius: 70px;
+  border: 1px solid #7c7c7c;
+  border-radius: 70px;
+  opacity: 0.5;
+}
+
+.accordion__summary--index {
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.accordion__summary {
+  & span {
+    font-family: "MonumentExtended", sans-serif;
+    font-weight: 700;
+  }
+}
+
+.accordion__details[open] {
+  background: #222222;
+  color: #ffffff;
+  opacity: 1;
+}
+
+.accordion__details[open] {
+  .accordion__summary--index {
+    color: #ffcc33;
+  }
+
+  .accordion_icon {
+    transform: rotate(-90deg) translateX(50%);
+    transition: all 0.3s ease;
+
+    & svg {
+      transition: all 0.3s ease;
+      & path {
+        fill: #fff;
+      }
+    }
+  }
+}
+
+.accordion__details[open] + .accordion__content {
+  grid-template-rows: 1fr;
+}
+
+summary {
+  position: relative;
+}
+
+summary::marker {
+  content: "";
+  position: absolute;
+}
+
+.left-aligned-class .abs {
+  left: 150px;
+  right: auto;
+  top: -60px;
+}
+
+.right-aligned-class .abs {
+  right: 150px;
+  left: auto;
+}
+
+.scrollup {
+  z-index: 100 !important;
+  cursor: pointer;
+  outline: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  box-shadow: #fc3 0px 0px 0px 3px;
+  width: 64px;
+  height: 64px;
+  line-height: 40px;
+  text-align: center;
+  position: fixed;
+  right: 10rem;
+  bottom: 15% !important;
+  background: #333;
+  padding: 0 0.3rem;
+  border-radius: 100%;
+  transform: scale(0);
+  transition: 0.4s;
+}
+.scrollup:active {
+  opacity: 0.6;
+}
+.show-scroll {
+  bottom: 5rem;
+  transform: scale(1);
+}
+
+@media screen and (max-width: 1440px) {
+  .scrollup {
+    right: 5rem;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .left-aligned-class .abs {
+    right: auto;
+    left: 10px;
+    width: calc(100% - 20px);
+  }
+  .right-aligned-class .abs {
+    left: auto;
+    right: 10px;
+    width: calc(100% - 20px);
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .scrollup {
+    right: 2rem;
+    width: 48px;
+    height: 48px;
+  }
+}
